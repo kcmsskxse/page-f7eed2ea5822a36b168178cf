@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "f93237659569090ec8c51081",
+  "owner": "kcmsskxse",
+  "repo": "page-f7eed2ea5822a36b168178cf",
+  "title": "Slice",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "f7eed2ea5822a36b168178cf",
+      "a": "Slice",
+      "b": "稳定全球clash加速器",
+      "entity": "Slice",
+      "brand": "Slice",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "3d64a86236cbb887ca619f3454170bb7be2404b6fd90acc09bd468e1231d3fa2",
+      "content": {
+        "primary_entity": "Slice",
+        "keyword1": "Slice",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_DESCRIPTION": "，面向需要稳定跨境连接的用户提供多档订阅，基础版、旗舰版与团队版按月或按年付费，覆盖不同流量与设备数量需求，客户端配置方式清晰，适合在常用设备上逐步完成订阅导入与节点选择。",
+          "AI_HERO_SUBTITLE": "多设备订阅，稳定跨境连接",
+          "AI_HERO_INTRO": "Slice 提供面向不同使用强度的订阅方案，从每月 100GB 到 1000GB 流量，支持 3 至 20 台设备同时在线，可根据日常设备数量与流量消耗选择合适档位，再按客户端说明完成订阅配置。",
+          "AI_VISUAL_TITLE": "Slice 订阅与设备选择",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖不同流量需求",
+          "AI_HIGHLIGHT_2": "支持常用客户端订阅导入",
+          "AI_HIGHLIGHT_3": "按设备数量选择适合的档位",
+          "AI_FEATURES_TITLE": "套餐与使用要点",
+          "AI_FEATURES_INTRO": "选择订阅时先看设备数量与每月流量，再看是否需要专线或流媒体解锁，最后决定按月还是按年付费。",
+          "AI_FEATURE_TITLE_1": "按流量选套餐",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB，旗舰版每月 300GB，团队版每月 1000GB，按日常用量匹配即可。",
+          "AI_FEATURE_TITLE_2": "按设备数定档",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台，多设备用户可优先考虑旗舰版。",
+          "AI_FEATURE_TITLE_3": "按周期看价格",
+          "AI_FEATURE_TEXT_3": "基础版 ¥15/月或 ¥150/年，旗舰版 ¥35/月或 ¥350/年，团队版 ¥85/月或 ¥850/年。",
+          "AI_CLIENTS_TITLE": "设备与客户端",
+          "AI_CLIENTS_INTRO": "不同设备使用对应客户端，按设备类型选择并依照客户端文档导入订阅。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版兼顾流量与设备数量，团队版面向高流量多设备场景，可对照 fixed_plans 中的数值选择。",
+          "AI_GUIDE_TITLE": "订阅配置三步",
+          "AI_GUIDE_INTRO": "从选套餐到完成订阅配置，按设备情况逐步操作。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "根据每月流量和设备数量，在基础版、旗舰版与团队版之间选定一个订阅。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认常用设备是否在支持范围内，并了解同时在线设备数量的限制。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "按照所用客户端的说明导入订阅信息，完成后选择合适节点连接使用。",
+          "AI_CLOSING_TITLE": "选好套餐再配置",
+          "AI_CLOSING_TEXT": "先按流量与设备数量选定订阅，再依照客户端文档完成导入。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_ANSWER_1": "基础版适合个人日常浏览，3 台设备与 100GB 月流量可满足手机加电脑的常规使用。",
+          "AI_FAQ_ANSWER_2": "旗舰版支持 5 台设备同时在线，适合手机、平板、电脑和电视等多设备家庭场景。",
+          "AI_FAQ_ANSWER_3": "年付更划算：基础版 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年，按需选择即可。",
+          "AI_FAQ_ANSWER_4": "下载对应客户端后，导入订阅链接或手动填写服务器信息，按客户端文档完成配置。",
+          "AI_FAQ_ANSWER_5": "基础版使用普通线路节点池，旗舰版配备 IPLC 专线并对游戏加速优化，团队版使用 VIP 高带宽节点。",
+          "AI_FAQ_QUESTION_1": "基础版适合哪些用户？",
+          "AI_FAQ_QUESTION_2": "旗舰版可以同时几台设备使用？",
+          "AI_FAQ_QUESTION_3": "年付和月付价格差多少？",
+          "AI_FAQ_QUESTION_4": "如何在客户端导入订阅？",
+          "AI_FAQ_QUESTION_5": "不同套餐的线路有什么区别？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--yfrw1gk40af65ammp.com",
+    "host": "xn--yfrw1gk40af65ammp.com"
+  },
+  "file_hashes": {
+    "index.html": "3edf2eaecab04d9bf7544e0c764a491d89003066b02c2dd58da5fabc086c9c0d",
+    "sitemap.xml": "0c87600c97c384cec011897924e954559b08b57441bc9e170ea5bc9ae66f2b44",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "551748178d728dfed511005e1807fe200356b6c5d2ec91485861bcb325eae677",
+    "robots.txt": "c8c3db299885e1919797f6d4559786fa7242014d605a3654bfa5ffca1efb9bca",
+    "82fa0e54f8d79a5529b14c5c6b2ee1a9.txt": "47ddfd9acf4cf227e6227e76eebc990e9b6e23279ad8c3a2b25e4e13c012fbd8"
+  },
+  "revision": "c348f3e2a479da47753a1e913ee330c26fc3ccabe2fb32497f3f7a646ea3bf0c"
+}
